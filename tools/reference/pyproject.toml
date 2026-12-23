@@ -1,0 +1,9 @@
+[project]
+name = "binaural-fixtures"
+version = "0.1.0"
+description = "Generates SciPy and h5py reference answers for the Rust tests"
+requires-python = ">=3.12,<3.13"
+dependencies = ["h5py", "numpy", "scipy"]
+
+[tool.uv]
+package = false
